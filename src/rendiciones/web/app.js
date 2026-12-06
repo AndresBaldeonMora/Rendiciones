@@ -1,7 +1,7 @@
 "use strict";
 const P=new URLSearchParams(location.search);
 let API=null;
-const LINKS={github:"",linkedin:"",cv:""};
+const LINKS={github:"https://github.com/AndresBaldeonMora",linkedin:"https://www.linkedin.com/in/andresbaldeonmora/",cv:""};
 const QUALITY={tests:53};
 const T={es:{nav:["Mesa de ejecución","Excepciones","Reglas","Historial","Cómo está hecho","Caso de estudio"],fict:"Datos inventados: empleados y empresas ficticios. Proyecto propio en Python; no es UiPath ni SAP Build.",demo:"Modo demostración: el flujo se simula en este navegador.",theme:["Modo oscuro","Modo claro"],
 h:"Sube las rendiciones. El flujo revisa cada una",lead:"Aprueba lo claro y te deja solo lo que necesita una persona.",drop:"Suelta aquí un Excel o CSV. Columnas: id, empleado, fecha, categoria, monto, comprobante, autorizacion. Máximo 2 000 filas.",choose:"Elegir archivo",load:"Cargar 40 rendiciones de ejemplo",run:"Ejecutar",pause:"Pausar",step:"Paso a paso",reset:"Reiniciar",
